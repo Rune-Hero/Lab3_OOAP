@@ -1,0 +1,3 @@
+Quick sort: 4 ms
+Shell sort: 11 ms
+Buble sort: 4269 ms
